@@ -1,0 +1,93 @@
+body 
+{ 
+  font-family: Arial, sans-serif; background: #eef2ff; margin: 0; padding: 20px; 
+}
+.card 
+{
+  background: white;
+  max-width: 580px;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+.top 
+{
+  background: #3b5bdb;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+.top h1 
+{ margin: 0 0 5px; font-size: 20px; 
+}
+.top p  { margin: 0; font-size: 13px; opacity: 0.85; }
+
+.body 
+{ padding: 25px; 
+}
+
+.title { color: #3b5bdb; font-weight: bold; font-size: 14px; margin: 20px 0 12px; }
+
+label 
+{ display: block; font-size: 13px; font-weight: bold; color: #333; margin-bottom: 5px; 
+}
+.red  { color: red; }
+
+input[type="text"], select, textarea {
+  width: 100%; padding: 9px 11px; border: 1.5px solid #ccc;
+  border-radius: 7px; font-size: 13px; box-sizing: border-box; margin-bottom: 14px;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: #3b5bdb; }
+textarea 
+{ resize: vertical; min-height: 70px; 
+}
+
+/* Star rating */
+.stars { display: flex; flex-direction: row-reverse; justify-content: flex-end; margin-bottom: 14px; }
+.stars input 
+{ display: none; 
+}
+.stars label 
+{ font-size: 28px; color: #ccc; cursor: pointer; font-weight: normal; 
+}
+.stars label:hover,
+.stars label:hover ~ label,
+.stars input:checked ~ label { color: #f59e0b; }
+
+/* Radio options */
+.opts label 
+{ font-weight: normal; display: flex; align-items: center; gap: 8px; margin-bottom: 7px; cursor: pointer; 
+}
+.opts input  { width: 15px; height: 15px; accent-color: #3b5bdb; }
+
+hr { border: none; border-top: 1.5px solid #eee; margin: 18px 0; }
+
+.err 
+{ color: red; font-size: 12px; margin-top: -10px; margin-bottom: 10px; display: none; 
+}
+
+button {
+  width: 100%; background: #3b5bdb; color: white;
+  border: none; padding: 12px; border-radius: 8px;
+  font-size: 15px; cursor: pointer; margin-top: 8px;
+}
+button:hover { background: #2f4ac0; }
+
+.thankyou 
+{ 
+  display: none; text-align: center; padding: 50px 25px; 
+}
+.thankyou .icon { font-size: 55px; }
+.thankyou h2 
+{ color: #3b5bdb; margin: 12px 0 8px; 
+}
+.thankyou p  
+{
+  color: #555; font-size: 14px; 
+}
+.again 
+{ 
+  color: #3b5bdb; cursor: pointer; margin-top: 15px; display: inline-block; font-size: 14px; 
+}

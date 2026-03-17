@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Industrial Visit Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="top">
+    <h1>🏭 Industrial Visit Feedback</h1>
+    <p>Share your experience with us honestly!</p>
+  </div>
+
+  <div class="body">
+    <form id="form">
+
+      <div class="title">📋 Student Info</div>
+
+      <label>Full Name <span class="red">*</span></label>
+      <input type="text" id="name" placeholder="Your full name">
+      <div class="err" id="e1">Please enter your name.</div>
+
+      <label>Roll Number <span class="red">*</span></label>
+      <input type="text" id="roll" placeholder="Your roll number">
+      <div class="err" id="e2">Please enter roll number.</div>
+
+      <label>Department <span class="red">*</span></label>
+      <select id="dept">
+        <option value="">-- Select --</option>
+        <option>Computer Science</option>
+        <option>Mechanical Engineering</option>
+        <option>Civil Engineering</option>
+        <option>Electrical Engineering</option>
+        <option>Electronics</option>
+      </select>
+      <div class="err" id="e3">Please select department.</div>
+
+      <hr>
+      <div class="title">🏢 Visit Details</div>
+
+      <label>Company Name <span class="red">*</span></label>
+      <input type="text" id="company" placeholder="Company you visited">
+      <div class="err" id="e4">Please enter company name.</div>
+
+      <label>Date of Visit</label>
+      <input type="text" id="date" placeholder="e.g. 10 March 2025">
+
+      <hr>
+      <div class="title">⭐ Rate Your Experience</div>
+
+      <label>Overall Visit</label>
+      <div class="stars">
+        <input type="radio" name="r1" id="r15" value="5"><label for="r15">★</label>
+        <input type="radio" name="r1" id="r14" value="4"><label for="r14">★</label>
+        <input type="radio" name="r1" id="r13" value="3"><label for="r13">★</label>
+        <input type="radio" name="r1" id="r12" value="2"><label for="r12">★</label>
+        <input type="radio" name="r1" id="r11" value="1"><label for="r11">★</label>
+      </div>
+
+      <label>Knowledge Gained</label>
+      <div class="stars">
+        <input type="radio" name="r2" id="r25" value="5"><label for="r25">★</label>
+        <input type="radio" name="r2" id="r24" value="4"><label for="r24">★</label>
+        <input type="radio" name="r2" id="r23" value="3"><label for="r23">★</label>
+        <input type="radio" name="r2" id="r22" value="2"><label for="r22">★</label>
+        <input type="radio" name="r2" id="r21" value="1"><label for="r21">★</label>
+      </div>
+
+      <hr>
+      <div class="title">📝 Your Opinion</div>
+
+      <label>Was this visit useful? <span class="red">*</span></label>
+      <div class="opts">
+        <label><input type="radio" name="useful" value="Very Useful"> Very Useful</label>
+        <label><input type="radio" name="useful" value="Useful"> Useful</label>
+        <label><input type="radio" name="useful" value="Not Much"> Not Much</label>
+        <label><input type="radio" name="useful" value="Not Useful"> Not Useful</label>
+      </div>
+      <div class="err" id="e5">Please select one option.</div>
+
+      <label>Any suggestions?</label>
+      <textarea id="suggest" placeholder="Write here..."></textarea>
+
+      <button type="button" onclick="submitForm()">Submit Feedback ✅</button>
+    </form>
+
+    <div class="thankyou" id="thankyou">
+      <div class="icon">🎉</div>
+      <h2>Thank You!</h2>
+      <p>Your feedback has been submitted successfully.</p>
+      <span class="again" onclick="resetForm()">← Submit another response</span>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
